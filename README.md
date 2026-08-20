@@ -9,10 +9,12 @@ To elucidate sex differences in Parkinson’s disease (PD), we conducted the lar
 ├── Analysis_codes/
 │ ├── 01A_PD_GWAMA_master.R # GWAS Meta-analyses: Female and Male (GWAMA)
 │ ├── 01B_Miami_Plot.R # Miami Plot Creation
-│ ├── 01C_XWAS_circos_plot.R # XWAS: Circos Plot Creation
-│ ├── 02A_XWAS_coloc_abf.R # Trait Pleiotropy and xQTL COLOC example script (ABF)
-│ ├── 02B_XWAS_coloc_susie.R # Trait Pleiotropy and xQTL COLOC example script (SuSiE)
-│ └── 03_bulk_DEG.R # Bulk brain tissue DEG analyses
+│ ├── 02A_Brain_PWAS_Analysis.R # Run PWAS using Fusion
+│ ├── 02B_Brain_PWAS_postprocessing.R # PWAS post-processing
+│ ├── 03A_pQTL_coloc_abf.R # pQTL Coloc ABF
+│ ├── 03B_pQTL_coloc_susie.R # pQTL Coloc SuSiE
+│ ├── 03C_pQTL_coloc_boost.R # pQTL Colocboost
+│ └── 04A_pQTL_SMR.R # pQTL Summary-based Mendelian Randomization
 └── README.md
 └── LICENSE
 ```
